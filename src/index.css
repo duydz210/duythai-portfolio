@@ -1,0 +1,122 @@
+:root {
+  /* Core Cyberpunk Void & Surfaces (DESIGN.md) */
+  --bg-void: #05060a;
+  --bg-surface: #0b0f1a;
+  --bg-elevated: #111827;
+  --bg-glass: rgba(11, 15, 26, 0.84);
+  --bg-glass-strong: rgba(8, 12, 22, 0.94);
+
+  /* Lines & Borders */
+  --line: #1e2a3f;
+  --line-bright: rgba(0, 240, 255, 0.38);
+  --line-blue: rgba(14, 165, 233, 0.28);
+
+  /* Text Hierarchy (WCAG AA+ on dark surfaces) */
+  --text: #e6f1ff;
+  --text-secondary: #b8c7de;
+  --text-muted: #8ea2c0;
+  --text-dim: #5e7496;
+
+  /* Neon Accents */
+  --neon-cyan: #00f0ff;
+  --neon-blue: #0ea5e9;
+  --neon-magenta: #ff2bd6;
+  --neon-violet: #7b2fff;
+  --neon-yellow: #fcee09;
+  --success: #2bffa6;
+  --danger: #ff3b5c;
+
+  /* Controlled Glow Tokens */
+  --glow-cyan: 0 0 8px rgba(0, 240, 255, 0.55), 0 0 24px rgba(0, 240, 255, 0.22);
+  --glow-blue: 0 0 12px rgba(14, 165, 233, 0.45), 0 0 28px rgba(14, 165, 233, 0.18);
+  --glow-magenta: 0 0 10px rgba(255, 43, 214, 0.45), 0 0 24px rgba(255, 43, 214, 0.18);
+
+  /* Typography */
+  --font-display: 'Chakra Petch', 'Be Vietnam Pro', system-ui, sans-serif;
+  --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  /* Motion & Shape */
+  --dur-fast: 150ms;
+  --dur-base: 300ms;
+  --dur-slow: 600ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-pill: 9999px;
+
+  --container-max: 1180px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--text);
+  background-color: var(--bg-void);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(0, 240, 255, 0.25);
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--neon-cyan);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 4px rgba(0, 240, 255, 0.18);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
